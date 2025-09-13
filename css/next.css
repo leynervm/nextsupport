@@ -1,0 +1,183 @@
+.btn-personalizado-next {
+    display: inline-block !important;
+    background: #0FB9B9 !important;
+    color: white !important;
+    border: 0 none !important;
+    border-radius: 0px !important;
+    cursor: pointer !important;
+    padding: 7px 10px !important;
+    text-decoration: none !important;
+    font-weight: normal !important;
+    transition: all .2s ease-in-out !important;
+}
+
+
+.btn-personalizado-next:hover,
+.btn-personalizado-next:focus {
+    background: #0B8C8C !important;
+    box-shadow: 0 0 0 1px white, 0 0 0 2px #0FB9B9 !important;
+}
+
+.btn2-personalizado-next {
+    display: inline-block !important;
+    background: #FC9426 !important;
+    color: white !important;
+    border: 0 none !important;
+    border-radius: 0px !important;
+    cursor: pointer !important;
+    padding: 7px 10px !important;
+    text-decoration: none !important;
+    font-weight: normal !important;
+    transition: all .2s ease-in-out !important;
+}
+
+.btn2-personalizado-next:hover,
+.btn2-personalizado-next:focus {
+    box-shadow: 0 0 0 1px white, 0 0 0 2px #FC9426 !important;
+}
+
+.btn3-personalizado-next {
+    display: inline-block;
+    background: #28b62c !important;
+    color: white !important;
+    border: 0 none !important;
+    border-radius: 0px !important;
+    cursor: pointer !important;
+    padding: 7px 10px !important;
+    text-decoration: none !important;
+    font-weight: normal !important;
+    transition: all .2s ease-in-out !important;
+}
+
+.btn3-personalizado-next:hover,
+.btn3-personalizado-next:focus {
+    box-shadow: 0 0 0 1px white, 0 0 0 2px #28b62c !important;
+}
+
+.btn-generar-reporte {
+    display: inline-block;
+    background: #28b62c ;
+    color: white !important;
+    border: 0 none ;
+    border-radius: 0px ;
+    cursor: pointer;
+    padding: 7px 10px;
+    text-decoration: none !important;
+    font-weight: normal;
+    transition: all .2s ease-in-out;
+    margin-left: 16px;
+    margin-right: 16px;
+}
+
+.btn-generar-reporte:hover,
+.btn-generar-reporte:focus {
+    box-shadow: 0 0 0 1px white, 0 0 0 2px #28b62c !important;
+}
+
+.btn-exportar-reporte {
+    display: block;
+    background: #838383 ;
+    color: white !important;
+    border: 0 none ;
+    border-radius: 0px ;
+    cursor: pointer;
+    padding: 7px 10px;
+    text-decoration: none !important;
+    font-weight: normal;
+    transition: all .2s ease-in-out;
+   /* margin-left: 16px;
+    margin-right: 16px;*/
+}
+
+.btn-exportar-reporte:hover,
+.btn-exportar-reporte:focus {
+    box-shadow: 0 0 0 1px white, 0 0 0 2px #838383 !important;
+}
+
+
+/*.sweet-alert > .sa-button-container {
+    display: flex !important;
+    justify-content: flex-end !important;
+    align-content: flex-end !important;
+}*/
+
+.sweet-alert > .sa-button-container button {
+    padding: 4px 8px;
+    font-size: 1.07rem ;
+    font-weight:normal;
+    font-family: 'Ubuntu';
+    margin: 0;
+    border-radius: 0.15rem;
+}
+
+.sweet-alert > .sa-button-container > .btn-default {
+    background: #F10808;
+    color: #FFF;
+    text-transform: capitalize ;
+    border-color: #D20707;
+}
+
+.sweet-alert > .sa-button-container > .btn-default:hover,
+.sweet-alert > .sa-button-container > .btn-default:focus {
+    background: #D20707 ;
+    box-shadow: inset 0 1px 1px rgb(0 0 0 / 8%), 0 0 8px rgb(204 204 204 / 60%);
+}
+
+.sweet-alert > .sa-button-container > .btn-default:focus {
+    box-shadow: 0 0 0 0.2rem rgb(255 94 84 / 50%) !important;
+}
+
+.sweet-alert > .sa-button-container > .sa-confirm-button-container > .confirm {
+    color: #FFF !important;
+    text-transform: capitalize !important;
+}
+
+
+
+
+/*#circle {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    width: 100px;
+    height: 100px;  
+}
+
+.loader {
+    width: calc(100% - 0px);
+    height: calc(100% - 0px);
+    border: 8px solid #162534;
+    border-top: 8px solid #09f;
+    border-radius: 50%;
+    animation: rotate 5s linear infinite;
+}
+
+@keyframes rotate {
+100% {transform: rotate(360deg);}
+}*/
+
+.lds-dual-ring {
+  display: inline-block;
+  width: 80px;
+  height: 80px;
+}
+.lds-dual-ring:after {
+  content: " ";
+  display: block;
+  width: 60px;
+  height: 60px;
+  margin: 8px;
+  border-radius: 50%;
+  border: 6px solid #fff;
+  border-color: #0FB9B9 transparent #0FB9B9 transparent;
+  animation: lds-dual-ring 1.2s linear infinite;
+}
+@keyframes lds-dual-ring {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}

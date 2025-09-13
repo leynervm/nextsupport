@@ -1,0 +1,580 @@
+* {
+    margin: 0;
+    padding: 0
+}
+
+@font-face {font-family: "Ubuntu"; 
+  src: url("../fonts/Ubuntu/Ubuntu.eot"); 
+  src: url("../fonts/Ubuntu/Ubuntu.eot?#iefix") format("embedded-opentype"),
+  url("../fonts/Ubuntu/Ubuntu.woff2") format("woff2"), 
+  url("../fonts/Ubuntu/Ubuntu.woff") format("woff"), 
+  url("../fonts/Ubuntu/Ubuntu.ttf") format("truetype"), 
+  url("../fonts/Ubuntu/Ubuntu.svg#Ubuntu") format("svg");
+}
+
+/*html {
+    height: 100%
+}*/
+
+#grad1 {
+    /*background-color: : #9C27B0;*/
+    /*background-image: linear-gradient(120deg, #FF4081, #81D4FA)*/
+}
+
+#msform {
+    text-align: center;
+    position: relative;
+    margin-top: 20px
+}
+
+#msform fieldset .form-card {
+    background: transparent ;
+    border: 0 none;
+    border-radius: 0px;
+    /*box-shadow: 0 2px 2px 2px rgba(0, 0, 0, 0.2);*/
+    padding: 20px;
+    box-sizing: border-box;
+    width: 100%;
+    /*margin: 0 3% 0px 3%;*/
+    position: relative
+}
+
+#msform fieldset {
+    background: white;
+    border: 0 none;
+    border-radius: 0.5rem;
+    box-sizing: border-box;
+    width: 100%;
+    margin: 0;
+    padding-bottom: 20px;
+    position: relative
+}
+
+#msform fieldset:not(:first-of-type) {
+    display: none
+}
+
+#msform fieldset .form-card {
+    text-align: left;
+    color: #9E9E9E
+}
+
+#msform input,
+#msform textarea {
+    padding: 0px 8px 4px 8px;
+    border: none;
+    border-bottom: 1px solid #ccc;
+    border-radius: 0px;
+    margin-bottom: 25px;
+    margin-top: 2px;
+    width: 100%;
+    box-sizing: border-box;
+    font-family: 'Ubuntu';
+    color: #2C3E50;
+    font-size: 16px;
+    letter-spacing: 1px
+}
+
+#msform input:focus,
+#msform textarea:focus {
+    -moz-box-shadow: none !important;
+    -webkit-box-shadow: none !important;
+    box-shadow: none !important;
+    border: none;
+    font-weight: bold;
+    border-bottom: 2px solid #0FB9B9;
+    outline-width: 0
+}
+
+#msform .action-button {
+    width: 100px;
+    background: #0FB9B9;
+    color: white;
+    border: 0 none;
+    border-radius: 0px;
+    cursor: pointer;
+    padding: 10px 20px;
+    margin: 10px 15px;
+    text-decoration: none;
+    font-weight: normal;
+}
+
+
+#msform .action-button:hover,
+#msform .action-button:focus {
+    box-shadow: 0 0 0 2px white, 0 0 0 3px #0FB9B9
+}
+
+#msform .action-button-previous {
+    width: 100px;
+    background: #616161;
+    font-weight: normal;
+    color: white;
+    border: 0 none;
+    border-radius: 0px;
+    cursor: pointer;
+    padding: 10px 15px;
+    margin: 10px 15px;
+    text-decoration: none;
+}
+
+#msform .action-button-previous:hover,
+#msform .action-button-previous:focus {
+    box-shadow: 0 0 0 2px white, 0 0 0 3px #616161
+}
+
+select.list-dt {
+    border: none;
+    outline: 0;
+    border-bottom: 1px solid #ccc;
+    padding: 2px 5px 3px 5px;
+    margin: 2px
+}
+
+select.list-dt:focus {
+    border-bottom: 2px solid #0FB9B9
+}
+
+.card {
+    z-index: 0;
+    border: none;
+    border-radius: 0.5rem;
+    position: relative
+}
+
+.fs-title {
+    font-size: 22px;
+    color: #2C3E50;
+    margin-bottom: 10px;
+    font-weight: bold;
+    font-style: italic;
+    text-align: center;
+}
+
+#progressbar {
+    margin: 20px 0px;
+    padding: 15px 0px;
+    overflow: hidden;
+    color: lightgrey
+}
+
+#progressbar .active {
+    color: #0FB9B9
+}
+
+#progressbar li {
+    list-style-type: none;
+    font-size: 14px;
+    font-weight: normal;
+    width: 25%;
+    float: left;
+    position: relative
+}
+
+#progressbar #ingreso:before {
+    font-family: FontAwesome;
+    content: "\f061"
+}
+
+#progressbar #proceso:before {
+    font-family: FontAwesome;
+    content: "\f085"
+}
+
+#progressbar #realizado:before {
+    font-family: FontAwesome;
+    content: "\f00c"
+}
+
+#progressbar #entregado:before {
+    font-family: FontAwesome;
+    content: "\f1d8"
+}
+
+#progressbar li:before {
+    width: 50px;
+    height: 50px;
+    line-height: 45px;
+    display: block;
+    font-size: 18px;
+    color: #000;
+    background: lightgray;
+    border-radius: 50%;
+    margin: 0 auto 10px auto;
+    padding: 2px
+}
+
+#progressbar li:after {
+    content: '';
+    width: 100%;
+    height: 2px;
+    background: lightgray;
+    position: absolute;
+    left: 0;
+    top: 25px;
+    z-index: -1
+}
+
+#progressbar li.active:before,
+#progressbar li.active:after {
+    background: #0FB9B9;
+    color:  white;
+}
+
+#progressbar li.active:hover{
+    
+    cursor: pointer;
+}
+
+
+.radio-group {
+    position: relative;
+    margin-bottom: 25px
+}
+
+.radio {
+    display: inline-block;
+    width: 204;
+    height: 104;
+    border-radius: 0;
+    background: lightblue;
+    box-shadow: 0 2px 2px 2px rgba(0, 0, 0, 0.2);
+    box-sizing: border-box;
+    cursor: pointer;
+    margin: 8px 2px
+}
+
+.radio:hover {
+    box-shadow: 2px 2px 2px 2px rgba(0, 0, 0, 0.3)
+}
+
+.radio.selected {
+    box-shadow: 1px 1px 2px 2px rgba(0, 0, 0, 0.1)
+}
+
+.fit-image {
+    width: 100%;
+    object-fit: cover
+}
+
+.itemResult {
+    font-size: 14px;
+    background: transparent;
+    padding: 10px 15px;
+    border-radius: 15px;
+    margin: 3px 15px;
+    color: #fff;
+    border-bottom: 3px solid #0FB9B9;
+    border-left: 3px solid #0FB9B9; 
+   /* -webkit-transform: skew(5deg);
+    -moz-transform: skew(5deg);
+    -ms-transform: skew(5deg);
+    -o-transform: skew(5deg);
+    transform: skew(5deg);*/
+}
+
+#datosResult{
+    margin: 15px 0px;
+}
+
+#datosResult li {
+    list-style-type: none;
+    /*font-size: 14px;
+    /*width: 25%;*/
+    float: left;
+    position: relative
+}
+
+#datosResult li strong{
+    font-weight: normal;
+    margin-left: 10px;
+}
+
+#datosResult #cliente:before {
+    font-size: 22px;
+    font-family: FontAwesome;
+    content: "\f007"
+}
+
+#datosResult #equipo:before {
+    font-size: 22px;
+    font-family: FontAwesome;
+    content: "\f108"
+}
+
+#datosResult #marca:before {
+    font-size: 22px;
+    font-family: FontAwesome;
+    content: "\f02b"
+}
+
+#datosResult #modelo:before {
+    font-size: 22px;
+    font-family: FontAwesome;
+    content: "\f05a"
+}
+
+#datosResult #serie:before {
+    font-size: 22px;
+    font-family: FontAwesome;
+    content: "\f00b"
+}
+
+#titleResult{
+    margin-top: 20px;
+    font-weight: normal;
+    font-style: italic;
+}
+
+#titleResult strong{
+    color: #0FB9B9;
+    font-weight: normal;
+}
+
+.form-card h5{
+    color: #000;
+    font-weight: bold;
+}
+
+/*BORDER DEL STATUS PROCESO DEL EQUIPO EN BUSQUEDA*/
+.box_proceso { 
+   /*box-sizing: border-box;*/
+}
+.proceso_border{
+    margin: 5px;
+    border-radius: .5rem;
+    box-shadow: 3px 4px 6px #C3C3C3;
+}
+
+.proceso_border h5{
+    text-align: center;
+    padding: 5px;
+}
+
+#form_buscar {
+    position: relative !important ; 
+    /*box-shadow: 0 0 2px #fff inset;*/
+}
+
+#alert_modalBusqueda {
+    position: absolute;
+    top: 45px;
+    z-index: 9999;
+    background: rgba(82,164,255,.5);
+    box-shadow: 0 0 10px rgba(82,164,255,.7);
+    color: #fff;
+    padding: 5px;
+    border-radius: 10px;
+    font-size: 14px;
+    max-width: 300px;
+    /*font-weight: bold;*/
+    font-style: italic;
+    display: none;
+}
+
+#alert_modalBusqueda span{
+    font-size: 14px;
+    /*box-shadow: 0 0 3px rgba(13,110,253,.8) inset;*/
+    color: rgba(13,110,253,1);
+    background: rgba(255,255,255,.9);
+    padding: 3px;
+    width: 20px;
+    height: 20px;
+    display: inline-block;
+    border-radius: 50%;
+    margin-right: 5px;
+}
+
+
+
+#form_buscar {
+
+}
+
+.text_search_next {
+    text-align: center;
+    font-size: 18px !important;
+    font-weight: bold;
+    border:  none;
+    outline: none;
+    background: #FFF;
+    border-radius: 30px !important;
+    box-shadow: 0 0 0 0.2rem #CDCDCD !important;
+    height: 40px;
+    letter-spacing: 2px;
+    color: #FFF;
+    transition: all .3s ease-in-out;
+}
+
+.text_search_next::placeholder {
+    color: rgba(120, 120, 120, 0.7);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.text_search_next:hover,
+.text_search_next:focus {
+    
+    box-shadow: 5 .2rem #0FB9B9 inset !important;
+    /*box-shadow: none !important;*/
+    border-radius: 0px !important;
+    /*box-shadow: 0 0 0 0.2rem #CDCDCD !important;*/
+    /*border-bottom: 3px solid #0FB9B9 !important;*/
+    background: transparent;
+    color: #0FB9B9;
+}
+
+.text_activo {
+   /* box-shadow: 0 .2rem #0FB9B9 !important;
+    border-radius: 0px !important;
+    background: transparent;
+    color: #0FB9B9;*/
+    box-shadow: 5 .2rem #0FB9B9 inset !important;
+    /*border-radius: 0px !important;*/
+    background: transparent;
+    color: #0FB9B9;
+}
+
+.btn_search_next {
+    font-size: 18px !important;
+    font-weight: bold;
+    border:  none;
+    border-radius: 0;
+    background: #0FB9B9;
+    padding: 0 10px;
+    line-height: 35px;
+    margin-left: 10px;
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    box-shadow: 0 0 0 0.2rem #CDCDCD !important;
+    transition: all .3s ease-in-out;
+}
+
+
+.btn_search_next:hover,
+.btn_search_next:focus {
+    background:transparent !important;
+    color: #0FB9B9 !important;
+    border-radius: 50%;
+    box-shadow: 0 0 0 0.2rem #0FB9B9 !important;
+    /*transform: rotate(720deg);*/
+    animation: 1s spin linear infinite;
+}
+
+/*#form_buscar .ui-autocomplete {
+  margin-top: 15px !important;
+}*/
+
+@keyframes spin {
+    from { transform: scale3d(1,1,1) rotateZ(0deg);  }
+    to { transform: scale3d(1,1,1) rotateZ(360deg); }
+}
+
+
+@media (max-width: 640px)  {
+
+    .text_search_next {
+        font-size: 14px !important;
+        border-radius: 20px !important;
+        box-shadow: 0 0 0 0.15rem #CDCDCD !important;
+        height: 30px;
+        letter-spacing: 2px;
+    }
+
+    .btn_search_next {
+        font-size: 14px !important;
+        padding: 0 7px;
+        line-height: 28px;
+        margin-left: 10px;
+        height: 30px;
+        width: 30px;
+        border-radius: 50%;
+        box-shadow: 0 0 0 0.15rem #CDCDCD !important;
+    }
+    .itemResult {
+        font-size: 11px;
+        background: transparent;
+        padding: 3px 10px;
+        border-radius: 10px;
+        margin: 3px 5px;
+    }
+
+    #datosResult  {
+        margin: 5px 0px;
+    }
+
+    #progressbar  {
+        margin: 5px 0px;
+        padding: 5px 0px;
+    }
+
+    #msform fieldset .form-card { 
+        padding: 10px;
+    }
+
+    #datosResult #cliente:before {
+        font-size: 14px;
+    }
+
+    #datosResult #equipo:before {
+        font-size: 14px;
+    }
+
+    #datosResult #marca:before {
+        font-size: 14px;
+    }
+
+    #datosResult #modelo:before {
+        font-size: 14px;
+    }
+
+    #datosResult #serie:before {
+        font-size: 14px;
+    }
+
+    #progressbar li:before {
+        width: 45px;
+        height: 45px;
+        line-height: 40px;
+        font-size: 12px;
+       
+    }
+
+    #titleResult{
+        margin-top: 5px;
+        font-size: 14px;
+    }
+
+    #progressbar li {  
+        font-size: 12px;   
+    }
+
+    #logo_buscar{
+        height: 60px;
+        width: auto;
+    }
+
+    .fs-title {
+        font-size: 18px;
+    }
+
+    .form-card h5{
+        font-size: 14px;
+        color: #000;
+        font-weight: bold;
+    }
+
+    .form-card p{
+        font-size: 11px;
+    }
+
+    .form-card img{
+        max-height: 100px;
+        width: auto;
+    }
+
+    .proceso_border{
+        margin: 10px;
+    }
+}
